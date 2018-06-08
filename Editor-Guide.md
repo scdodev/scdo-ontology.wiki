@@ -1,8 +1,6 @@
 # Editor's Guide for SCDO developers
 
-# SETTING UP
-
-## Editing environment
+## SETTING UP
 
 1. Install [Protege 5.2](http://protege.stanford.edu/) or higher.
 
@@ -13,7 +11,9 @@ Optional:
 4. The Term Metadata editor plugin (Alpha), to be found at: http://wiki.geneontology.org/index.php/Ontology_editor_plugins
 5. The obsolescence plugin  (see http://wiki.geneontology.org/index.php/Ontology_editor_plugins; note the plugin is called org.nescent.protege.obo-actions.jar).
 
-## PRE-EDIT CHECKLIST
+## Editing environment
+
+### PRE-EDIT CHECKLIST
 
 Do you have an ID range in the idranges file (hp-idranges.owl), in
 the src/ontology/ directory)? If not, Vicky or Khuthala can add one for you.
