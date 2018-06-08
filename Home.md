@@ -12,6 +12,6 @@ The SCDO provides an ontology to describe and annotate all aspects of Sickle Cel
 
 ## GitHub tutorials
  * [GitHub Guide](https://guides.github.com/activities/hello-world/)
- * [Markdown Cheatsheet](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+ * [Markdown Cheat sheet](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
 This wiki was adopted from the [Human Phenotype Ontology Editors Guide](https://github.com/obophenotype/human-phenotype-ontology/wiki).
