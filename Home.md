@@ -1,4 +1,4 @@
-# Welcome to the Sickle Cell Disease Ontology (SCDO) wiki!
+# Welcome to the Sickle Cell Disease Ontology (SCDO) wiki
 
 **This ontology is incomplete and still under development**
 
