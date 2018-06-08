@@ -79,6 +79,8 @@ https://github.com/liveontologies/elk-reasoner/wiki
 1. Navigate to the SCDO repository in GitHub desktop and then 'fetch origin
 2. Click Current Branch
 3. Click New Branch
+4. Give your branch a name, such as Curator_branch
+5. Click create branch
 
 NOTE: If you get an error in the opening that says "org.xml.sax.SAXParseException: XML document structures must start and end within the same entity." this is an error in reading files from the web. Don't worry about it, just simply wait a few minutes and try again with a fresh opening of Protege.
 
