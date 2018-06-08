@@ -9,7 +9,7 @@ If you do not immediately find the term you are looking for, please look for syn
 If you find such a term, then make a term request SYNONYM Request: Please add "_My synonym_" to existing SCDO term "_Term_"
 
 ## Annotations for an SCDO term
-To make a new term request, please create a *new issue* on the [issue tracker](https://github.com/scdodev/scdo-ontology/issues), and please provide the following information:
+To make a new term request, please create a **new issue** on the [issue tracker](https://github.com/scdodev/scdo-ontology/issues), and please provide the following information:
 
 1. **Preferred Label:** What is the name of the term? This should be the name most commonly used by the community.
 2. **Synonyms.** If you are aware of synonyms for you term, please include them in your term request.
