@@ -12,6 +12,13 @@ Optional:
 4. The Term Metadata editor plugin (Alpha), to be found at: http://wiki.geneontology.org/index.php/Ontology_editor_plugins
 5. The obsolescence plugin  (see http://wiki.geneontology.org/index.php/Ontology_editor_plugins; note the plugin is called org.nescent.protege.obo-actions.jar).
 
+Optional:
+1. Download [GitHub Desktop](https://desktop.github.com/) (as an alternative to using the command line.)
+2. File -> Clone a repository
+3. Click URL
+4. Copy the URL for this repository from the [main page](https://github.com/scdodev/scdo-ontology) - click the clone or download button, and copy the https URL
+5. Paste the URL in the URL field and wait for the repository to download
+
 ## Editing environment
 
 ### PRE-EDIT CHECKLIST
@@ -64,9 +71,14 @@ https://github.com/liveontologies/elk-reasoner/wiki
 
 ### Create a new branch:
 
+#### Command line:
 1. See [instructions here](https://docs.google.com/document/d/18ec4ZJA5Goa6ecOwGUjTNcATZr3DTVqAcJeWTltEp3A/edit#heading=h.cjs5w5alq7wl) to create a new branch using the command line.
-2. Before starting to edit, do a `git pull` on the command line, or 'fetch origin' in GitHub Desktop.
 3. Then, open the file scdo-edit.owl in Protege
+
+#### GitHub Desktop
+1. Navigate to the SCDO repository in GitHub desktop and then 'fetch origin
+2. Click Current Branch
+3. Click New Branch
 
 NOTE: If you get an error in the opening that says "org.xml.sax.SAXParseException: XML document structures must start and end within the same entity." this is an error in reading files from the web. Don't worry about it, just simply wait a few minutes and try again with a fresh opening of Protege.
 
