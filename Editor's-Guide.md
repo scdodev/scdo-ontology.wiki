@@ -23,7 +23,7 @@ Optional:
 
 ### PRE-EDIT CHECKLIST
 
-Do you have an ID range in the idranges file (hp-idranges.owl), in
+Do you have an ID range in the idranges file (scdo-idranges.owl), in
 the src/ontology/ directory)? If not, Vicky or Khuthala can add one for you.
 
 Ensure that you have Protege configured to generate new URIs in your
