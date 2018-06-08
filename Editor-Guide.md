@@ -1,41 +1,11 @@
-# Welcome to the Human Phenotype Ontology wiki!
+# Welcome to the Sickle Cell Disease Ontology (SCDO) wiki!
 
-The HPO provides an ontology to describe and annotate the phenotypic manifestations of human disease. The HPO provides classes (terms) that describe the individual manifestations of disease (signs, symptoms, laboratory measurements, imaging, etc.). This wiki is mainly intended for the HPO team and all those who would like to contribute to the HPO by suggesting new terms, providing bug reports, or developing disease annotations. The wiki contains general observations on long-term goals of the HPO project (which include deepening and expanding coverage of common diseases and cancer), as well as guidelines for text and computational definitions.
+The SCDO provides an ontology to describe and annotate all aspects of Sickle Cell Disease. The SCDO provides classes (terms) that describe the individual components of the disease, such as hemoglobinopathies, phenotypes and associated diseases. This wiki is mainly intended for the SCDO team and all those who would like to contribute to the SCDO by editing the ontology, or suggesting new terms or changes, and reporting issues. 
 
 ## User Docs
  * [How to make a good term request](How-to-make-a-good-term-request)
- * [What makes up a good HPO term?](What-makes-up-a-good-HPO-term%3F)
- * [General definitions](General-definitions)
- * [Bundled terms](Bundled-terms)
- * [Immunology](Immunology)
- * [Nephrology](Nephrology)
- * [Neurology](Neurology)
- * [Skeletal](Skeletal)
- * [Ophthalmology](Ophthalmology)
- * [Assays](Assays)
- * [Downloadable files](Downloadable-files)
-
 
 ## Editor Docs
  * [Editor Guide](Editor-Guide)
- * [Layperson synonym annotation: Best practices](Layperson-synonym-annotation)
- * [Term Obsoletion](Obsoletion)
- * [Numerical synonyms](Numerical-synonyms)
- * [Release pipeline](Release-pipeline)
- * [Annotations](Annotations)
- * [Keeping the OWL Top Level Clean](OWLTopLevel)
- * [Running the Makefile](hpOboMakefile)
 
-## Design Patterns
-  * [General-rules-for-design-patterns](General-rules-for-design-patterns)
-  * [Design Patterns for Lab Values](Design-Patterns-for-Lab-Values)
-  * [Movement](Movement)
-  * [Spectra and subclasses](Spectrums-and-subclasses)
-  * [Restrictions for phenotype logical definitions](Restriction)
-  * [Terms with identical logical definitions](IdenticalDefinition)
-
-## Strategy Docs
-  * [Past Medical History](Past Medical History)
-  * [Craniofacial musings](Craniofacial---proposed-changes)
-
-This editors guide was adopted from the [Human Phenotype Ontology Editors Guide](https://github.com/obophenotype/human-phenotype-ontology/wiki).
+This wiki was adopted from the [Human Phenotype Ontology Editors Guide](https://github.com/obophenotype/human-phenotype-ontology/wiki).
