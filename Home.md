@@ -7,7 +7,7 @@ The SCDO provides an ontology to describe and annotate all aspects of Sickle Cel
 ## User Docs
  * [How to make a good term request](How-to-make-a-good-term-request)
 
-## Editor Docs
- * [Editor Guide](Editor-Guide)
+## Editor's Docs
+ * [Editor's Guide](Editor-Guide)
 
 This wiki was adopted from the [Human Phenotype Ontology Editors Guide](https://github.com/obophenotype/human-phenotype-ontology/wiki).
