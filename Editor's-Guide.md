@@ -65,7 +65,7 @@ https://github.com/liveontologies/elk-reasoner/wiki
 ### Create a new branch:
 
 1. See [instructions here](https://docs.google.com/document/d/18ec4ZJA5Goa6ecOwGUjTNcATZr3DTVqAcJeWTltEp3A/edit#heading=h.cjs5w5alq7wl) to create a new branch using the command line.
-2. Before starting to edit, do a `git pull` on the command line, or fetch from origin from GitHub Desktop.
+2. Before starting to edit, do a `git pull` on the command line, or 'fetch origin' in GitHub Desktop.
 3. Then, open the file scdo-edit.owl in Protege
 
 NOTE: If you get an error in the opening that says "org.xml.sax.SAXParseException: XML document structures must start and end within the same entity." this is an error in reading files from the web. Don't worry about it, just simply wait a few minutes and try again with a fresh opening of Protege.
