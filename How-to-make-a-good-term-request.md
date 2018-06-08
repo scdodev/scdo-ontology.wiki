@@ -1,14 +1,14 @@
 The following is intended to serve as a guide for anyone who would like to contribute to the SCDO project by making new term requests.
 
-# Does the term you are looking for already exist?
+## Does the term you are looking for already exist?
 First, please look at the current [SCDO browser](https://www.ebi.ac.uk/ols/ontologies/scdo) and check whether the term is already there. It is also possible to view the SCDO using [Protege](http://protege.stanford.edu/).
 
-# Is the term you are looking for a synonym of an existing term?
+## Is the term you are looking for a synonym of an existing term?
 If you do not immediately find the term you are looking for, please look for synonyms. One way of doing this with one of the [SCDO browser](https://www.ebi.ac.uk/ols/ontologies/scdo) is to go to a likely parent of the term and peruse all of the children to spot a likely synonym.
 
 If you find such a term, then make a term request SYNONYM Request: Please add "_My synonym_" to existing SCDO term "_Term_"
 
-# Annotations for an SCDO term
+## Annotations for an SCDO term
 To make a new term request, please create a *new issue* on the [issue tracker](https://github.com/scdodev/scdo-ontology/issues), and please provide the following information:
 
 1. **Preferred Label:** What is the name of the term? This should be the name most commonly used by the community.
