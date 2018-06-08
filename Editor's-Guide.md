@@ -144,15 +144,15 @@ Annotation Property Convention
 | **description source** | Required | A source from where the formal description was derived. This can be in the form of a link to a relevant webpage, the IRI of a term in an existing ontology, a reference to specific literature, etc. |
 | **dc:source** | Required | If information other than the formal description was taken from the same or a different source, this source should be recorded using this property. |
 | **dc:creator** | Required | This property should be used if the SCDO was responsible for creating the description. In such a case, the “description adapted from source” property is not used. |
-| **abbreviation** | Required | For providing an abbreviation (including acronyms). |
+| **abbreviation** | _Optional_ | For providing an abbreviation (including acronyms). |
 | **database cross reference** | Required | For providing IDs/accessions as references to external resources. |
-| **rdfs:comment** | Required | For additional information about the term. |
-| **skos:prefLabel** | Required | Makes the name displayed different from that provided by the “rdfs:label” property. |
-| **curator note** | Required | For notes relevant to the curator(s). |
-| **hasRelatedSynonym** | Optional | used when the synonym is related but not exact, broader or narrower.|
-| **hasExactSynonym** | Optional | used when the synonym is an exact synonym of the term.|
-| **hasBroaderSynonym ** | Optional| used when the synonym is a broader term that includes the term being annotated. |
-| **hasNarrowerSynonym** | Optional | used when the synonym is a narrower term that is a further classification of the term being annotated (not necessarily in the ontology). |
+| **rdfs:comment** | _Optional_ | For additional information about the term. |
+| **skos:prefLabel** | _Optional_ | Makes the name displayed different from that provided by the “rdfs:label” property. |
+| **curator note** | _Optional_ | For notes relevant to the curator(s). |
+| **hasRelatedSynonym** | _Optional_ | used when the synonym is related but not exact, broader or narrower.|
+| **hasExactSynonym** | _Optional_ | used when the synonym is an exact synonym of the term.|
+| **hasBroaderSynonym** | _Optional_ | used when the synonym is a broader term that includes the term being annotated. |
+| **hasNarrowerSynonym** | _Optional_ | used when the synonym is a narrower term that is a further classification of the term being annotated (not necessarily in the ontology). |
 
 A number of other annotation properties may be given for a term. It is important that such properties are used uniformly across the terms they apply to.
 
