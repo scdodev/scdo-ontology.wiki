@@ -76,11 +76,24 @@ https://github.com/liveontologies/elk-reasoner/wiki
 3. Then, open the file scdo-edit.owl in Protege
 
 #### GitHub Desktop
-1. Navigate to the SCDO repository in GitHub desktop and then 'fetch origin
+If you are a contributor to the SCDO ontology, please work on a new branch and do a pull request:
+1. Navigate to the SCDO repository in GitHub desktop and then 'fetch origin'
 2. Click Current Branch
 3. Click New Branch
 4. Give your branch a name, such as Curator_branch
 5. Click create branch
+
+If you are not a contributor in the scdo-ontology, please fork this repo and work on a new branch in your local repository, and work on a branch and do a pull request.
+To fork the repository:
+1. From the [main page](https://github.com/scdodev/scdo-ontology), click fork in the upper right hand corner.
+2. Download the forked repository to GitHub desktop. 
+3. Follow the instructions above to create a new branch.
+
+After you have edited and committed to your branch, go back to the main [repository page](https://github.com/nicolevasilevsky/scdo-ontology).
+1. Refresh the page - at the top of the page, you should see an option to create a new pull request.
+2. Click new create pull request
+3. Add a commit message
+4. The pull request is now ready for review and can be merged.
 
 NOTE: If you get an error in the opening that says "org.xml.sax.SAXParseException: XML document structures must start and end within the same entity." this is an error in reading files from the web. Don't worry about it, just simply wait a few minutes and try again with a fresh opening of Protege.
 
