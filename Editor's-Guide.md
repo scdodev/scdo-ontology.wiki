@@ -136,25 +136,23 @@ All parts of hyphenated words should be capitalised, e.g. X-Ray.
 
 Annotation Property Convention
 
-These annotation properties are compulsory for each term:
-* **rdfs:label** - The term’s label/name.
-* **dc:description** - A formal description of the term.	
-* **description source** - A source from where the formal description was derived. This can be in the form of a link to a relevant webpage, the IRI of a term in an existing ontology, a reference to specific literature, etc.
-* **dc:source** - If information other than the formal description was taken from the same or a different source, this source should be recorded using this property.
-* **description adapted from source** - This property is used to indicate whether or not the description is an adaptation of a description given in the source(s).
-* **dc:creator** – This property should be used if the SCDO was responsible for creating the description. In such a case, the “description adapted from source” property is not used.
-
-Where appropriate, these annotation properties should be used:
-* **abbreviation** – for providing an abbreviation (including acronyms)
-* **database cross reference** -  for providing IDs/accessions as references to external resources.
-* rdfs:comment - for additional information about the term.
-* **skos:prefLabel** - makes the name displayed different from that provided by the “rdfs:label” property.
-* **curator note** – for notes relevant to the curator(s).
-* **Synonym properties:**
-  * hasRelatedSynonym - used when the synonym is related but not exact, broader or narrower.
-  * hasExactSynonym - used when the synonym is an exact synonym of the term.
-  * hasBroaderSynonym - used when the synonym is a broader term that includes the term being annotated.
-  * hasNarrowerSynonym - used when the synonym is a narrower term that is a further classification of the term being annotated (not necessarily in the ontology).
+| Annotation  | Required | Description |
+| ------------- | ------------- | ------------- 
+| **rdfs:label**  | Required  | The term’s label/name.|
+| **dc:description** | Required   | A formal description of the term. |
+| **description source** | Required   | A source from where the formal description was derived. This can be in the form of a link to a relevant webpage, the IRI of a term in an existing ontology, a reference to specific literature, etc. |
+| **description source** | Required | A source from where the formal description was derived. This can be in the form of a link to a relevant webpage, the IRI of a term in an existing ontology, a reference to specific literature, etc. |
+| **dc:source** | Required | If information other than the formal description was taken from the same or a different source, this source should be recorded using this property. |
+| **dc:creator** | Required | This property should be used if the SCDO was responsible for creating the description. In such a case, the “description adapted from source” property is not used. |
+| **abbreviation** | Required | For providing an abbreviation (including acronyms). |
+| **database cross reference** | Required | For providing IDs/accessions as references to external resources. |
+| **rdfs:comment** | Required | For additional information about the term. |
+| **skos:prefLabel** | Required | Makes the name displayed different from that provided by the “rdfs:label” property. |
+| **curator note** | Required | For notes relevant to the curator(s). |
+| **hasRelatedSynonym** | Optional | used when the synonym is related but not exact, broader or narrower.|
+| **hasExactSynonym** | Optional | used when the synonym is an exact synonym of the term.|
+| **hasBroaderSynonym ** | Optional| used when the synonym is a broader term that includes the term being annotated. |
+| **hasNarrowerSynonym** | Optional | used when the synonym is a narrower term that is a further classification of the term being annotated (not necessarily in the ontology). |
 
 A number of other annotation properties may be given for a term. It is important that such properties are used uniformly across the terms they apply to.
 
