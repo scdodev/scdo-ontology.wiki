@@ -145,7 +145,7 @@ Annotation Property Convention
 | **dc:source** | Required | If information other than the formal description was taken from the same or a different source, this source should be recorded using this property. |
 | **dc:creator** | Required | This property should be used if the SCDO was responsible for creating the description. In such a case, the “description adapted from source” property is not used. |
 | **abbreviation** | _Optional_ | For providing an abbreviation (including acronyms). |
-| **database cross reference** | Required | For providing IDs/accessions as references to external resources. |
+| **database cross reference** |  _Optional_ | For providing IDs/accessions as references to external resources. |
 | **rdfs:comment** | _Optional_ | For additional information about the term. |
 | **skos:prefLabel** | _Optional_ | Makes the name displayed different from that provided by the “rdfs:label” property. |
 | **curator note** | _Optional_ | For notes relevant to the curator(s). |
