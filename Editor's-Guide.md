@@ -134,7 +134,7 @@ The first letter of each word should be capitalised. This excludes small words (
 All parts of hyphenated words should be capitalised, e.g. X-Ray.
 
 
-Annotation Property Convention
+### Annotation Property Conventions
 
 | Annotation  | Required | Description |
 | ------------- | ------------- | ------------- 
